@@ -1,0 +1,7 @@
+defensenews:
+  adapter: "adapters.defensenews:DefenseNewsAdapter"
+  description: "Defense News 军事新闻网站"
+
+defensenews_homepage:
+  adapter: "adapters.defensenews_homepage:DefenseNewsHomepageAdapter"
+  description: "Defense News 主页第一条新闻爬虫"

@@ -1,0 +1,19 @@
+# 翻译API配置示例
+# 复制此文件为 .env 并填入你的API密钥
+
+# DeepSeek API (推荐)
+# 获取地址: https://platform.deepseek.com/
+DEEPSEEK_API_KEY=sk-1e5b543b7bac4b5cb150fa0d97b0974f
+
+# 豆包 API (字节跳动)
+# 获取地址: https://console.volcengine.com/ark
+DOUBAO_API_KEY=your_doubao_api_key_here
+
+# 智谱AI API
+# 获取地址: https://open.bigmodel.cn/
+ZHIPU_API_KEY=your_zhipu_api_key_here
+
+# 注意：
+# 1. 只需要设置其中一个API密钥即可
+# 2. 优先级: DEEPSEEK > DOUBAO > ZHIPU
+# 3. 也可以通过命令行参数 --translator 和 --api-key 指定
